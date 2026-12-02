@@ -53,7 +53,11 @@ Hi, I'm **Nitish Kumar** — a backend-focused software engineer from **India** 
         <li>Live peak RPS charts, throttled request metrics &amp; API key provisioning</li>
       </ul>
       <p>
-        <code>Java</code> <code>Maven</code> <code>Next.js 14</code> <code>TypeScript</code> <code>Tailwind</code>
+        <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" height="22" alt="Java" />
+        <img src="https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white" height="22" alt="Maven" />
+        <img src="https://img.shields.io/badge/Next.js_14-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" height="22" alt="Next.js 14" />
+        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" height="22" alt="TypeScript" />
+        <img src="https://img.shields.io/badge/Tailwind-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" height="22" alt="Tailwind CSS" />
       </p>
       <p>
         <a href="https://github.com/Nitnk2002/API-Rate-Limiter">Backend Repo</a> ·
@@ -69,7 +73,10 @@ Hi, I'm **Nitish Kumar** — a backend-focused software engineer from **India** 
         <li>Containerized Java service built with Maven &amp; Docker for clean deployment</li>
       </ul>
       <p>
-        <code>Java</code> <code>Maven</code> <code>Docker</code> <code>REST API</code>
+        <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" height="22" alt="Java" />
+        <img src="https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white" height="22" alt="Maven" />
+        <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" height="22" alt="Docker" />
+        <img src="https://img.shields.io/badge/REST_API-0EA5E9?style=for-the-badge&logo=openapiinitiative&logoColor=white" height="22" alt="REST API" />
       </p>
       <p>
         <a href="https://github.com/Nitnk2002/Feature-flag-And-Remote-config">Source Code</a>
@@ -85,7 +92,11 @@ Hi, I'm **Nitish Kumar** — a backend-focused software engineer from **India** 
         <li>End-to-end integration with a dedicated TypeScript web application</li>
       </ul>
       <p>
-        <code>Java</code> <code>Gradle</code> <code>Python</code> <code>TypeScript</code> <code>Docker</code>
+        <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" height="22" alt="Java" />
+        <img src="https://img.shields.io/badge/Gradle-02303A?style=for-the-badge&logo=gradle&logoColor=white" height="22" alt="Gradle" />
+        <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" height="22" alt="Python" />
+        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" height="22" alt="TypeScript" />
+        <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" height="22" alt="Docker" />
       </p>
       <p>
         <a href="https://github.com/Nitnk2002/expense-services">Expense</a> ·
@@ -102,7 +113,10 @@ Hi, I'm **Nitish Kumar** — a backend-focused software engineer from **India** 
         <li>Teacher class creation and automated attendance tracking backed by Supabase</li>
       </ul>
       <p>
-        <code>TypeScript</code> <code>Python</code> <code>Supabase</code> <code>AI/ML</code>
+        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" height="22" alt="TypeScript" />
+        <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" height="22" alt="Python" />
+        <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" height="22" alt="Streamlit" />
+        <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white" height="22" alt="Supabase" />
       </p>
       <p>
         <a href="https://github.com/Nitnk2002/face-and-voice-attendence-system">Source Code</a> ·
