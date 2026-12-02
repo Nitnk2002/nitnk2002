@@ -28,12 +28,16 @@
 
 ### About Me
 
+<img align="right" src="./assets/nitish_anime_avatar.jpg" width="170" alt="Nitish Kumar" />
+
 Hi, I'm **Nitish Kumar** — a backend-focused software engineer from **India** who enjoys building resilient APIs, containerized microservices, and clean full-stack developer tools.
 
 - **Currently building:** [API Rate Limiter](https://github.com/Nitnk2002/API-Rate-Limiter) and its [real-time analytics dashboard](https://api-rate-limiter-ui-sigma.vercel.app)
 - **Currently learning:** **Spring Boot Ecosystem**, distributed systems patterns, and cloud-native infrastructure
 - **Core interests:** System design, API reliability, event-driven architecture, and competitive programming
 - **Contact:** [nitnk2002@gmail.com](mailto:nitnk2002@gmail.com)
+
+<br clear="right" />
 
 <p align="center"><img src="./assets/divider.svg" width="100%" alt="" /></p>
 
