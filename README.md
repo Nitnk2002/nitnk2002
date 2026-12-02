@@ -1,11 +1,19 @@
-<!-- Header Banner -->
+<!-- Animated Header Banner (Self-Hosted) -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:0EA5E9&height=200&section=header&text=Nitish%20Kumar&fontSize=52&fontColor=FFFFFF&fontAlignY=38&desc=Backend%20Developer%20%7C%20Java%20%26%20Spring%20Boot%20%7C%20Distributed%20Systems&descAlignY=62&descSize=18&animation=fadeIn" width="100%" alt="Nitish Kumar Header Banner" />
+  <img src="./assets/header.svg" width="100%" alt="Nitish Kumar — Backend Developer" />
 </div>
 
+<!-- Animated Typing Tagline -->
+<div align="center">
+  <a href="https://github.com/Nitnk2002">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=1000&color=38BDF8&center=true&vCenter=true&width=720&lines=Building+Scalable+Backend+Systems+%26+APIs;Java+%C2%B7+Spring+Boot+%C2%B7+Microservices+%C2%B7+Docker;Distributed+Caching%2C+Rate+Limiting+%26+Messaging;Turning+Complex+Architecture+into+Clean+Code" alt="Typing SVG" />
+  </a>
+</div>
+
+<!-- Social & Coding Profiles -->
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/nitnk2002)
+[![LinkedIn](https://custom-icon-badges.demolab.com/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin-white&logoColor=white)](https://linkedin.com/in/nitnk2002)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:nitnk2002@gmail.com)
 [![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/nitnk2002)
 [![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://www.leetcode.com/nitnk2002)
@@ -16,30 +24,93 @@
 
 </div>
 
----
+<p align="center"><img src="./assets/divider.svg" width="100%" alt="" /></p>
 
 ### About Me
 
-Hi, I'm **Nitish Kumar** — a backend-focused software developer from **India** who enjoys designing scalable APIs, distributed backend services, and clean full-stack applications.
+Hi, I'm **Nitish Kumar** — a backend-focused software engineer from **India** who enjoys building resilient APIs, containerized microservices, and clean full-stack developer tools.
 
-- **Currently building:** [API Rate Limiter](https://github.com/Nitnk2002/API-Rate-Limiter) along with its [live monitoring dashboard](https://api-rate-limiter-ui-sigma.vercel.app)
-- **Currently learning:** **Spring Boot Framework**, microservices architecture, and cloud-native infrastructure
-- **Focus areas:** Backend engineering, system design, distributed caching/messaging, and algorithmic problem solving
-- **Reach me at:** [nitnk2002@gmail.com](mailto:nitnk2002@gmail.com)
+- **Currently building:** [API Rate Limiter](https://github.com/Nitnk2002/API-Rate-Limiter) and its [real-time analytics dashboard](https://api-rate-limiter-ui-sigma.vercel.app)
+- **Currently learning:** **Spring Boot Ecosystem**, distributed systems patterns, and cloud-native infrastructure
+- **Core interests:** System design, API reliability, event-driven architecture, and competitive programming
+- **Contact:** [nitnk2002@gmail.com](mailto:nitnk2002@gmail.com)
 
----
+<p align="center"><img src="./assets/divider.svg" width="100%" alt="" /></p>
 
-### Featured Projects
+### Top Projects
 
-| Project | Description | Stack & Links |
-| :--- | :--- | :--- |
-| **[API Rate Limiter](https://github.com/Nitnk2002/API-Rate-Limiter)** | Backend API rate-limiting service paired with an interactive web dashboard for testing and observing request throttling. | `Java` `TypeScript` · [UI Repo](https://github.com/Nitnk2002/api-rate-limiter-ui) · [Live Demo](https://api-rate-limiter-ui-sigma.vercel.app) |
-| **[Feature Flag & Remote Config](https://github.com/Nitnk2002/Feature-flag-And-Remote-config)** | Service for managing dynamic feature flags and remote application configuration without redeployments. | `Java` `Backend` |
-| **[Expense Tracker Microservices](https://github.com/Nitnk2002/expense-services)** | Multi-service system combining authentication, expense management, data-science services, and a web client. | `Java` `Python` `TypeScript` · [Auth](https://github.com/Nitnk2002/Auth-Services) · [DS Service](https://github.com/Nitnk2002/ds-services) · [Frontend](https://github.com/Nitnk2002/expense-tracker-app) |
-| **[Face & Voice Attendance System](https://github.com/Nitnk2002/face-and-voice-attendence-system)** | Biometric attendance web application leveraging face and voice verification workflows. | `TypeScript` · [Live Demo](https://apni-kaksha-nine.vercel.app) |
-| **[Spring Boot Journal App](https://github.com/Nitnk2002/springboot-journal-app)** | RESTful journaling backend built with Spring Boot and modern Java backend practices. | `Java` `Spring Boot` |
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/Nitnk2002/API-Rate-Limiter">API Rate Limiter &amp; Dashboard</a></h4>
+      <p>Backend traffic-throttling service paired with an animated real-time observability dashboard.</p>
+      <ul>
+        <li>Supports <b>Token Bucket, Leaky Bucket &amp; Sliding Window</b> rules per endpoint</li>
+        <li>Live peak RPS charts, throttled request metrics &amp; API key provisioning</li>
+      </ul>
+      <p>
+        <code>Java</code> <code>Maven</code> <code>Next.js 14</code> <code>TypeScript</code> <code>Tailwind</code>
+      </p>
+      <p>
+        <a href="https://github.com/Nitnk2002/API-Rate-Limiter">Backend Repo</a> ·
+        <a href="https://github.com/Nitnk2002/api-rate-limiter-ui">UI Repo</a> ·
+        <a href="https://api-rate-limiter-ui-sigma.vercel.app"><b>Live Demo</b></a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/Nitnk2002/Feature-flag-And-Remote-config">Feature Flag &amp; Remote Config</a></h4>
+      <p>Centralized backend control plane for safe feature rollouts and dynamic runtime configuration.</p>
+      <ul>
+        <li>Toggle application features and push config changes without redeployments</li>
+        <li>Containerized Java service built with Maven &amp; Docker for clean deployment</li>
+      </ul>
+      <p>
+        <code>Java</code> <code>Maven</code> <code>Docker</code> <code>REST API</code>
+      </p>
+      <p>
+        <a href="https://github.com/Nitnk2002/Feature-flag-And-Remote-config">Source Code</a>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/Nitnk2002/expense-services">Expense Tracker Microservices</a></h4>
+      <p>Polyglot distributed architecture splitting auth, core expense workflows, analytics, and UI into independent services.</p>
+      <ul>
+        <li>Separate containerized <b>Auth</b>, <b>Expense</b>, and <b>Data Science</b> microservices</li>
+        <li>End-to-end integration with a dedicated TypeScript web application</li>
+      </ul>
+      <p>
+        <code>Java</code> <code>Gradle</code> <code>Python</code> <code>TypeScript</code> <code>Docker</code>
+      </p>
+      <p>
+        <a href="https://github.com/Nitnk2002/expense-services">Expense</a> ·
+        <a href="https://github.com/Nitnk2002/Auth-Services">Auth</a> ·
+        <a href="https://github.com/Nitnk2002/ds-services">DS Service</a> ·
+        <a href="https://github.com/Nitnk2002/expense-tracker-app">Web App</a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/Nitnk2002/face-and-voice-attendence-system">Apni Kaksha — AI Attendance Platform</a></h4>
+      <p>Full-stack AI classroom attendance platform automating roll-call for Indian classrooms.</p>
+      <ul>
+        <li>Dual biometric verification using <b>face recognition</b> and <b>voice verification</b></li>
+        <li>Teacher class creation and automated attendance tracking backed by Supabase</li>
+      </ul>
+      <p>
+        <code>TypeScript</code> <code>Python</code> <code>Supabase</code> <code>AI/ML</code>
+      </p>
+      <p>
+        <a href="https://github.com/Nitnk2002/face-and-voice-attendence-system">Source Code</a> ·
+        <a href="https://apni-kaksha-nine.vercel.app"><b>Live Demo</b></a>
+      </p>
+    </td>
+  </tr>
+</table>
 
----
+> **Also check out:** [Spring Boot Journal App](https://github.com/Nitnk2002/springboot-journal-app) (`Java` · `Spring Boot` · `Docker`) and [DSA with Java](https://github.com/Nitnk2002/DSA-WITH-JAVA) (`Algorithms & Problem Solving`).
+
+<p align="center"><img src="./assets/divider.svg" width="100%" alt="" /></p>
 
 ### Tech Stack & Tools
 
@@ -89,22 +160,26 @@ Hi, I'm **Nitish Kumar** — a backend-focused software developer from **India**
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
 
----
+<p align="center"><img src="./assets/divider.svg" width="100%" alt="" /></p>
 
 ### GitHub Analytics
 
 <div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Nitnk2002&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Nitish Kumar's GitHub Stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nitnk2002&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Nitish Kumar's Top Languages" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Nitnk2002&theme=tokyonight" width="95%" alt="Nitish Kumar's GitHub Profile Summary" />
+</div>
+
+<div align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Nitnk2002&theme=tokyonight" width="47%" alt="Nitish Kumar's GitHub Stats" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Nitnk2002&theme=tokyonight" width="47%" alt="Nitish Kumar's Top Languages" />
 </div>
 
 <div align="center">
   <img src="https://streak-stats.demolab.com/?user=Nitnk2002&theme=tokyonight&hide_border=true&background=0D1117" alt="Nitish Kumar's GitHub Streak" />
 </div>
 
----
+<br />
 
-<!-- Footer Banner -->
+<!-- Animated Footer Banner (Self-Hosted) -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0EA5E9,50:1E3A8A,100:0F172A&height=100&section=footer" width="100%" alt="Footer Banner" />
+  <img src="./assets/footer.svg" width="100%" alt="Footer Banner" />
 </div>
